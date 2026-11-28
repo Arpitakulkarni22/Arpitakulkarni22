@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm a Software Developer 👋
 
-<!--
-**Arpitakulkarni22/Arpitakulkarni22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BE Graduate | Aspiring Python Developer
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- I am a recent Engineering graduate.
+- Interested in Python Development and Software Development.
+- Passionate about learning new technologies and solving problems.
+- Currently improving my programming and development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- Java(Basics)
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+
+**Database**
+- MySQL
+- SQL
+
+**Tools**
+- Git
+- GitHub
+- Arduino IDE
+- ThingSpeak
+
+## 🎓 Education
+- Bachelor of Engineering
+- CGPA: 9.01
+
+## 🚀 Projects
+1. Renewable Energy Monitoring System for Microgrids
+2. Automatic School Bell System
+
+## 📚 Currently Learning
+- Advanced Python
+- SQL
+- Data Structures and Algorithms
+- Full Stack Development
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/arpita-kulkarni05/
+- GitHub: github.com/Arpitakulkarni22S
+
+---
+⭐ Thank you for visiting my profile!
