@@ -23,11 +23,17 @@
 - MySQL
 - SQL
 
+**Frame Works**
+- Django
+
 **Tools**
 - Git
 - GitHub
 - Arduino IDE
 - ThingSpeak
+- VS Code
+- Pycharm
+- MY SQL workbench
 
 ## 🎓 Education
 - Bachelor of Engineering
