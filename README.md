@@ -51,7 +51,7 @@
 
 ## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/arpita-kulkarni05/
-- GitHub: github.com/Arpitakulkarni22S
+- GitHub: github.com/Arpitakulkarni22
 
 ---
 ⭐ Thank you for visiting my profile!
